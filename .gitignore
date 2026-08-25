@@ -1,0 +1,15 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment variables (for future use)
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
