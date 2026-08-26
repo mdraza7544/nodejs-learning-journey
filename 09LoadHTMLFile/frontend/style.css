@@ -1,0 +1,230 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-mateblack: #2C2C2C;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #E5E7EB;
+}
+
+.wrapper {
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: var(--primary-mateblack);
+    border-radius: 10px;
+    padding: 40px 30px;
+}
+
+.wrapper h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.wrapper .input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 40px;
+    font-size: 16px;
+    color: var(--primary-mateblack);
+    padding: 20px 50px 20px 20px;
+}
+
+.input-box input::placeholder {
+    color: var(--primary-mateblack);
+    font-size: medium;
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.wrapper .remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+    padding: 0 10px;
+}
+
+.remember-forgot label input {
+    accent-color: var(--primary-mateblack);
+    margin-right: 5px;
+}
+
+.remember-forgot a {
+    color: var(--primary-mateblack);
+    text-decoration: none;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+.wrapper .btn {
+    width: 100%;
+    height: 50px;
+    background-color: var(--primary-mateblack);
+    color: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10 rgba(0, 0, 0, .1);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.wrapper .register-link {
+    text-align: center;
+    margin: 20px 0 15px;
+    font-size: 14.5px;
+}
+
+.register-link p a {
+    color: var(--primary-mateblack);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE DESIGN ONLY
+   ========================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .wrapper {
+        width: 90%;
+        padding: 35px 25px;
+    }
+
+    .wrapper h1 {
+        font-size: 32px;
+    }
+
+    .input-box {
+        height: 48px;
+    }
+
+    .input-box input {
+        font-size: 15px;
+        padding: 18px 45px 18px 18px;
+    }
+
+    .wrapper .btn {
+        height: 48px;
+        font-size: 15px;
+    }
+
+    .wrapper .remember-forgot {
+        font-size: 13.5px;
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .wrapper .register-link {
+        font-size: 13.5px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+    body {
+        padding: 20px;
+    }
+
+    .wrapper {
+        width: 100%;
+        padding: 30px 20px;
+        border-radius: 8px;
+    }
+
+    .wrapper h1 {
+        font-size: 28px;
+    }
+
+    .wrapper .input-box {
+        margin: 20px 0;
+        height: 45px;
+    }
+
+    .input-box input {
+        font-size: 14px;
+        padding: 15px 45px 15px 15px;
+    }
+
+    .input-box i {
+        font-size: 18px;
+        right: 15px;
+    }
+
+    .wrapper .btn {
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .wrapper .remember-forgot {
+        font-size: 12.5px;
+        margin: -10px 0 15px;
+    }
+
+    .wrapper .register-link {
+        font-size: 12.5px;
+        margin-top: 15px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 320px) {
+    .wrapper {
+        padding: 25px 15px;
+    }
+
+    .wrapper h1 {
+        font-size: 24px;
+    }
+
+    .input-box input {
+        font-size: 13px;
+    }
+
+    .wrapper .btn {
+        font-size: 13px;
+    }
+
+    .wrapper .remember-forgot,
+    .wrapper .register-link {
+        font-size: 11.5px;
+    }
+}
